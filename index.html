@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>卜云 · 八字运势</title>
+    <meta name="description" content="卜云：本地优先的八字命理与塔罗工具。排盘、每日运势、塔罗全部在你自己的浏览器里完成，不注册、不上传。" />
+    <meta name="theme-color" content="#0e1116" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="卜云 · 八字运势" />
+    <meta property="og:description" content="本地优先的八字命理与塔罗工具：排盘、运势、趣占、塔罗，数据只留在你自己的浏览器。" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1116'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23c8842f' font-family='serif'%3E%E5%8D%9C%3C/text%3E%3C/svg%3E" />
+    <style>
+      html,
+      body,
+      #app {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background: #0e1116;
+        color: #e8e6e1;
+        font-family: 'PingFang SC', 'Microsoft YaHei', 'Source Han Sans SC', system-ui, sans-serif;
+      }
+      #boot {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        gap: 12px;
+        letter-spacing: 0.3em;
+        color: #9aa3ad;
+        font-size: 13px;
+      }
+      #boot i {
+        width: 22px;
+        height: 22px;
+        border: 2px solid #3a424c;
+        border-top-color: #c8842f;
+        border-radius: 50%;
+        animation: spin 0.9s linear infinite;
+      }
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="boot"><i></i>玄 机 子 正 在 起 盘</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
